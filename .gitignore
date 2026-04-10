@@ -57,4 +57,12 @@ ipython_config.py
 # uv
 .uv/
 
-files/
+# Extractor data files
+Extractor/files/
+
+# Node / React
+node_modules/
+card-builder/node_modules/
+card-builder/dist/
+card-builder/.env
+card-builder/.env.*

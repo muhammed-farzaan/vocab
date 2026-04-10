@@ -1,0 +1,2 @@
+To get the number of items in json file
+uv run python -c "import json, os; path=os.path.join('files','arabic_enrichment.json'); data=json.load(open(path, encoding='utf-8-sig')); print(len(data))"

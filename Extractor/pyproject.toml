@@ -1,0 +1,17 @@
+[project]
+name = "vocab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14.3"
+dependencies = [
+    "camel-tools>=1.5.7",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pdf2image>=1.17.0",
+    "pdfplumber>=0.11.9",
+    "pillow>=12.2.0",
+    "pytesseract>=0.3.13",
+    "render-html>=1.0.1",
+    "tokenizers>=0.20",
+]

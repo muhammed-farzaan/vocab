@@ -9,6 +9,7 @@ Arabic Vocabulary Extractor
 
 Requirements:
     pip install pdfplumber pandas openpyxl Pillow pytesseract pdf2image camel-tools
+    uv add pdfplumber pandas openpyxl Pillow pytesseract pdf2image camel-tools tokenizers>=0.20
 
 External:
     - Tesseract OCR installed with Arabic language pack
