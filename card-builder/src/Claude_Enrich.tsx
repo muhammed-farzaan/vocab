@@ -73,6 +73,11 @@ async function sleep(ms) {
   return new Promise(r => setTimeout(r, ms));
 }
 
+// headers: {
+//   "Content-Type": "application/json",
+//   "x-api-key": "your-api-key-here",
+//   "anthropic-version": "2023-06-01"
+// }
 async function enrichBatch(batch, retries) {
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
